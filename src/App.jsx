@@ -1,4 +1,4 @@
-import "bootstrap/dist/css/bootstrap.min.css";
+import "./meusite/estilizacao/bootstrap.min.css";
 import Cabecalho from './meusite/cabecalho';
 import CartaoPerfil from './meusite/cartaoPerfil';
 import Rodape from './meusite/rodape';
