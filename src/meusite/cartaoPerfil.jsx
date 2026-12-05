@@ -13,7 +13,7 @@ function CartaoPerfil() {
         Reconheço a importância da prática para o meu aprendizado na disciplina de{' '}
         <b>Desenvolvimento Web</b> e reafirmo meu compromisso em manter as entregas em dia (a partir de hoje).
       </p>
-    
+      <button className="btn btn-primary">Aceitar desculpas</button>
     </>
   );
 }
